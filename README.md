@@ -1,7 +1,7 @@
 # InfoSys-SpringBoard Interns Fashion-Ecommerce-Project
 
 ## Project Overview  
-This project is a **Fashion E-Commerce Website**, designed as part of my internship project. It is a fully functional e-commerce platform with core features such as product browsing, user authentication, shopping cart management, order processing, and admin analytics. The theme of the website is centered around fashion, offering users a seamless and engaging shopping experience.
+This project is a **Fashion E-Commerce Website**, designed as part of my internship project. It is a fully functional e-commerce platform with core features such as product browsing, user authentication, shopping cart management, order processing, and admin analytics. The theme of the website is centered around fashion, offering users a seamless and engaging shopping experience. Below is the whole process:
 
 
 ## Technologies Used
